@@ -5,6 +5,7 @@
 **Front-end Developer (JavaScript) · Building my path in web development**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/v1ctor09)
+[![Portfolio](https://img.shields.io/badge/Portfolio-4F8CFF?style=for-the-badge&logo=internetexplorer&logoColor=white)](https://v1ctor09.github.io/portfolio/)
 
 </div>
 
@@ -51,6 +52,7 @@ I'm a 17-year-old developer focused on **front-end web development**. I'm curren
 
 | Project | Description | Tech |
 |---|---|---|
+| [🎨 Portfolio](https://v1ctor09.github.io/portfolio/) | Personal portfolio, responsive landing page ([repo](https://github.com/v1ctor09/portfolio)) | HTML, CSS |
 | [📝 Task Manager](#) | Simple task manager with localStorage | HTML, CSS, JS |
 | [🌦️ Weather App](#) | Weather forecast using a public API | HTML, CSS, JS, API |
 | [🎮 Memory Game](#) | Card matching game with scores | HTML, CSS, JS |
