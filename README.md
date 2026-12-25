@@ -5,7 +5,8 @@
 **Front-end Developer (JavaScript) · Building my path in web development**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/v1ctor09)
-[![Portfolio](https://img.shields.io/badge/Portfolio-4F8CFF?style=for-the-badge&logo=internetexplorer&logoColor=white)](https://v1ctor09.github.io/portfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-7c5cff?style=for-the-badge&logo=internetexplorer&logoColor=white)](https://meuportifoliojvs.netlify.app)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joaobrgd8@gmail.com)
 
 </div>
 
@@ -48,21 +49,20 @@ I'm a 17-year-old developer focused on **front-end web development**. I'm curren
 
 ## 📁 Featured Projects
 
-<!-- Atualize conforme criar os projetos (troque os nomes e links) -->
-
 | Project | Description | Tech |
 |---|---|---|
-| [🎨 Portfolio](https://v1ctor09.github.io/portfolio/) | Personal portfolio, responsive landing page ([repo](https://github.com/v1ctor09/portfolio)) | HTML, CSS |
-| [📝 Task Manager](#) | Simple task manager with localStorage | HTML, CSS, JS |
-| [🌦️ Weather App](#) | Weather forecast using a public API | HTML, CSS, JS, API |
-| [🎮 Memory Game](#) | Card matching game with scores | HTML, CSS, JS |
+| [🎨 Portfolio](https://meuportifoliojvs.netlify.app) | Personal portfolio, dark theme, editable via `config.js` ([repo](https://github.com/v1ctor09/portfolio)) | HTML, CSS, JS |
+| [🎬 Clone Netflix](https://v1ctor09.github.io/clone-netflix/) | Streaming UI: hero, carousels, dynamic navbar ([repo](https://github.com/v1ctor09/clone-netflix)) | HTML, CSS, JS |
+| [🛒 MEUMERCADO](https://v1ctor09.github.io/meumercado/) | E-commerce demo: catalog, search, cart, checkout ([repo](https://github.com/v1ctor09/meumercado)) | HTML, CSS, JS |
 
 ## 📫 Let's connect!
 
 I'm currently looking for **internship, junior and freelance opportunities**. Feel free to reach out!
 
+**Email:** [joaobrgd8@gmail.com](mailto:joaobrgd8@gmail.com)
+
 <div align="center">
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,50:1a1a2e,100:16213e&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:7c5cff,50:1a1a2e,100:16213e&height=120&section=footer)
 
 </div>
