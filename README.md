@@ -54,6 +54,7 @@ I'm a 17-year-old developer focused on **front-end web development**. I'm curren
 | [🎨 Portfolio](https://meuportifoliojvs.netlify.app) | Personal portfolio, dark theme, editable via `config.js` ([repo](https://github.com/v1ctor09/portfolio)) | HTML, CSS, JS |
 | [🎬 Clone Netflix](https://v1ctor09.github.io/clone-netflix/) | Streaming UI: hero, carousels, dynamic navbar ([repo](https://github.com/v1ctor09/clone-netflix)) | HTML, CSS, JS |
 | [🛒 MEUMERCADO](https://v1ctor09.github.io/meumercado/) | E-commerce demo: catalog, search, cart, checkout ([repo](https://github.com/v1ctor09/meumercado)) | HTML, CSS, JS |
+| [🌦️ Clima Agora](https://v1ctor09.github.io/clima-app/) | Live weather by city via REST API: geocoding, keyboard nav, loading/error states ([repo](https://github.com/v1ctor09/clima-app)) | HTML, CSS, JS |
 
 ## 📫 Let's connect!
 
